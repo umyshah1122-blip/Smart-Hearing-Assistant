@@ -1,7 +1,25 @@
 # Smart Hearing Assistant 🎧
+## 📸 Application Screenshots
+
+### Login
+![Login](login.png)
+
+### Signup
+![Signup](signup.png)
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### Hearing Test
+![Hearing Test](hearing-test.png)
+
+### History
+![History](history.png)
+
+### Profile Settings
+![Profile Settings](profile-settings.png)
 
 A state-of-the-art Flutter mobile and web application designed to act as an intelligent, age-adaptive hearing test companion. Engineered around advanced Human-Computer Interaction (HCI) concepts, the application prioritizes accessibility, real-time error prevention, and clean aesthetic feedback.
-
 ---
 
 ## 🌟 Core System Features
